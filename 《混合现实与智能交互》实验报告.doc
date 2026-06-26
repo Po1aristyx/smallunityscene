@@ -1,0 +1,51 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>实验报告</title>
+<style>
+body { font-family: "SimSun", "Microsoft YaHei", sans-serif; line-height: 1.5; }
+h1 { text-align: center; font-size: 20pt; font-weight: bold; margin-bottom: 30px; }
+h2 { font-size: 14pt; font-weight: bold; margin-top: 20px; }
+p, li { font-size: 12pt; }
+.bold { font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>《混合现实与智能交互》实验报告</h1>
+
+<p><span class="bold">所使用的工具软件及环境：</span><br>
+1. 操作系统：Windows 10 / Windows 11<br>
+2. 开发引擎：Unity 2018<br>
+3. AR SDK：Vuforia Engine 7<br>
+4. 编程语言：C#</p>
+
+<h2>一、实验目的：</h2>
+<ol>
+<li>掌握基于 Unity 3D 和 Vuforia 引擎的增强现实（AR）应用开发流程。</li>
+<li>掌握 Vuforia 图像目标检测（Image Target）与位姿追踪配置。</li>
+<li>掌握 Unity 3D 物理引擎（Rigidbody, Collider）与碰撞触发机制（OnTriggerEnter）。</li>
+<li>掌握 C# 脚本对 3D 模型的动态加载、按键交互事件以及对 Animator 状态机的“动作驱动”。</li>
+<li>学会独立完成场景搭建、UI 设计、特效添加以及最终应用的编译与发布。</li>
+</ol>
+
+<h2>二、实验内容：</h2>
+<ol>
+<li><b>AR 环境搭建与脱卡</b>：在 Unity 中集成 Vuforia，配置 License Key 与识别图数据库。开启 Device Pose Tracking 使得模型在丢失图片后依然锚定在物理空间中，实现“模型脱卡”功能。针对地形无法隐藏的 Bug，编写自定义脚本修复渲染逻辑。</li>
+<li><b>场景与特效构建</b>：搭建包含高山地形（Terrain）的三维场景，使用 Water4Simple 添加动态水面效果，并为模型与场景部署火焰等粒子特效（Particle System）。</li>
+<li><b>动态加载与 UI 设计</b>：设计 UI 文字公告牌以提示后期拓展功能。编写 <code>DynamicLoader</code> 脚本，通过 UGUI 按钮在指定的空间锚点动态实例化（Instantiate）生成 3D 人物模型。</li>
+<li><b>动作驱动控制</b>：编写脚本实时监听 WASD 及 J、K 键输入，结合 <code>transform.Translate</code> 操控角色位移，并运用代码动态调用 Animator 状态机切换待机、移动、攻击、跳跃等动画，实现高阶动作驱动。</li>
+<li><b>物理碰撞触发多媒体</b>：为控制角色添加运动学刚体（Kinematic Rigidbody）以防止重力乱飘，为 NPC 添加触发器（Trigger）。编写物理检测代码，在角色进入触发范围的瞬间动态调用 VideoPlayer 播放视频。</li>
+</ol>
+
+<h2>三、实验结果</h2>
+<p><i>（提示：请在此处贴上您的应用运行截图，比如大山场景图、人物动作图、触发视频图等）</i></p>
+<p>应用成功实现了图像扫描以及 3D 场景与虚拟角色的结合。运行中，玩家能够通过 UI 按钮成功生成人物，并用键盘流畅控制人物的移动、跳跃和攻击等动作。当控制人物走进指定的 NPC 触发区域时，成功触发了场景上方大屏幕的视频自动播放功能。各项交互逻辑清晰，画面流畅，无穿模或物理乱飞 Bug，完整并超额达到了大作业任务书的各项设计要求。</p>
+
+<h2>四、实验心得</h2>
+<p>在本次实验中，我不仅熟练掌握了 Unity 3D 和 Vuforia 的基础开发流程，更深刻体会到了底层逻辑与工程实践的结合。例如，在处理旧版本 Vuforia 无法自动隐藏地形的问题时，我学会了通过脚本干预生命周期来修复引擎 Bug；在处理人物模型物理碰撞导致“飞天”的问题时，我深刻理解了运动学刚体（Kinematic）在触发器中的巧妙运用。同时，在查阅资料的过程中，我也了解了关于不同平台（如 Windows exe、UWP 与 Android）调用底层摄像头权限的差异与限制。</p>
+<p>这次大作业极大地锻炼了我的 C# 代码逻辑编写能力，让我学会了如何用代码去驱动角色的 Animator 状态机，也极大提升了我排查 Bug、解决实际工程问题的耐心与技巧，为今后的开发积累了非常宝贵的经验。</p>
+
+</body>
+</html>
