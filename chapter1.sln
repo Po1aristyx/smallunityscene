@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{3CF8F618-DA23-3769-B5E7-7CE51BAE53EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{04EA9C06-83C7-D839-C7A5-B74734E64CAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VuforiaScripts", "VuforiaScripts.csproj", "{29405358-B102-FE31-B0DC-8F4B30D720DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor-firstpass", "Assembly-CSharp-Editor-firstpass.csproj", "{1E0F596C-7A61-AFB6-F163-E8301FF653A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VuforiaEditorScripts", "VuforiaEditorScripts.csproj", "{B6AD96CD-D4AD-0558-ED8F-4C3F3D33A93F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3CF8F618-DA23-3769-B5E7-7CE51BAE53EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CF8F618-DA23-3769-B5E7-7CE51BAE53EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CF8F618-DA23-3769-B5E7-7CE51BAE53EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CF8F618-DA23-3769-B5E7-7CE51BAE53EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04EA9C06-83C7-D839-C7A5-B74734E64CAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04EA9C06-83C7-D839-C7A5-B74734E64CAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04EA9C06-83C7-D839-C7A5-B74734E64CAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04EA9C06-83C7-D839-C7A5-B74734E64CAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29405358-B102-FE31-B0DC-8F4B30D720DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29405358-B102-FE31-B0DC-8F4B30D720DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29405358-B102-FE31-B0DC-8F4B30D720DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29405358-B102-FE31-B0DC-8F4B30D720DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E0F596C-7A61-AFB6-F163-E8301FF653A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E0F596C-7A61-AFB6-F163-E8301FF653A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E0F596C-7A61-AFB6-F163-E8301FF653A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E0F596C-7A61-AFB6-F163-E8301FF653A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6AD96CD-D4AD-0558-ED8F-4C3F3D33A93F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6AD96CD-D4AD-0558-ED8F-4C3F3D33A93F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6AD96CD-D4AD-0558-ED8F-4C3F3D33A93F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6AD96CD-D4AD-0558-ED8F-4C3F3D33A93F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+	EndGlobalSection
+EndGlobal
